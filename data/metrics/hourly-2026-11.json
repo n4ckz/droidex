@@ -5967,5 +5967,221 @@
   "plays": 8722,
   "recommendations": 8,
   "uniquePlayers": 13012
+ },
+ "2026-11-28T16": {
+  "averageMinutesPerPlayer": 31.04,
+  "favorites": 34,
+  "minutesPlayed": 431543,
+  "peakCCU": 7282,
+  "plays": 8885,
+  "recommendations": 14,
+  "uniquePlayers": 13901
+ },
+ "2026-11-28T17": {
+  "averageMinutesPerPlayer": 30.44,
+  "favorites": 29,
+  "minutesPlayed": 454488,
+  "peakCCU": 7819,
+  "plays": 9729,
+  "recommendations": 8,
+  "uniquePlayers": 14930
+ },
+ "2026-11-28T18": {
+  "averageMinutesPerPlayer": 30.63,
+  "favorites": 32,
+  "minutesPlayed": 486795,
+  "peakCCU": 8256,
+  "plays": 10180,
+  "recommendations": 10,
+  "uniquePlayers": 15894
+ },
+ "2026-11-28T19": {
+  "averageMinutesPerPlayer": 29.39,
+  "favorites": 30,
+  "minutesPlayed": 430119,
+  "peakCCU": 7548,
+  "plays": 9145,
+  "recommendations": 7,
+  "uniquePlayers": 14633
+ },
+ "2026-11-28T20": {
+  "averageMinutesPerPlayer": 30.88,
+  "favorites": 22,
+  "minutesPlayed": 486402,
+  "peakCCU": 9601,
+  "plays": 11179,
+  "recommendations": 6,
+  "uniquePlayers": 15752
+ },
+ "2026-11-28T21": {
+  "averageMinutesPerPlayer": 36.36,
+  "favorites": 26,
+  "minutesPlayed": 964724,
+  "peakCCU": 18096,
+  "plays": 20716,
+  "recommendations": 8,
+  "uniquePlayers": 26535
+ },
+ "2026-11-28T22": {
+  "averageMinutesPerPlayer": 39.6,
+  "favorites": 32,
+  "minutesPlayed": 1090119,
+  "peakCCU": 18357,
+  "plays": 13307,
+  "recommendations": 8,
+  "uniquePlayers": 27531
+ },
+ "2026-11-28T23": {
+  "averageMinutesPerPlayer": 38.79,
+  "favorites": 27,
+  "minutesPlayed": 1007771,
+  "peakCCU": 17329,
+  "plays": 12663,
+  "recommendations": 8,
+  "uniquePlayers": 25978
+ },
+ "2026-11-29T00": {
+  "averageMinutesPerPlayer": 37.46,
+  "favorites": 30,
+  "minutesPlayed": 914820,
+  "peakCCU": 16031,
+  "plays": 11790,
+  "recommendations": 15,
+  "uniquePlayers": 24422
+ },
+ "2026-11-29T01": {
+  "averageMinutesPerPlayer": 36.73,
+  "favorites": 33,
+  "minutesPlayed": 875751,
+  "peakCCU": 14921,
+  "plays": 12167,
+  "recommendations": 8,
+  "uniquePlayers": 23841
+ },
+ "2026-11-29T02": {
+  "averageMinutesPerPlayer": 35.45,
+  "favorites": 17,
+  "minutesPlayed": 675650,
+  "peakCCU": 13105,
+  "plays": 8624,
+  "recommendations": 4,
+  "uniquePlayers": 19057
+ },
+ "2026-11-29T03": {
+  "averageMinutesPerPlayer": 36.71,
+  "favorites": 26,
+  "minutesPlayed": 616281,
+  "peakCCU": 10727,
+  "plays": 8427,
+  "recommendations": 7,
+  "uniquePlayers": 16789
+ },
+ "2026-11-29T04": {
+  "averageMinutesPerPlayer": 36.23,
+  "favorites": 20,
+  "minutesPlayed": 723097,
+  "peakCCU": 12786,
+  "plays": 12418,
+  "recommendations": 7,
+  "uniquePlayers": 19956
+ },
+ "2026-11-29T05": {
+  "averageMinutesPerPlayer": 37.52,
+  "favorites": 19,
+  "minutesPlayed": 713092,
+  "peakCCU": 12521,
+  "plays": 8900,
+  "recommendations": 5,
+  "uniquePlayers": 19006
+ },
+ "2026-11-29T06": {
+  "averageMinutesPerPlayer": 37.8,
+  "favorites": 24,
+  "minutesPlayed": 624551,
+  "peakCCU": 11071,
+  "plays": 7440,
+  "recommendations": 13,
+  "uniquePlayers": 16522
+ },
+ "2026-11-29T07": {
+  "averageMinutesPerPlayer": 37.41,
+  "favorites": 12,
+  "minutesPlayed": 541697,
+  "peakCCU": 9727,
+  "plays": 6817,
+  "recommendations": 4,
+  "uniquePlayers": 14480
+ },
+ "2026-11-29T08": {
+  "averageMinutesPerPlayer": 37.31,
+  "favorites": 13,
+  "minutesPlayed": 485006,
+  "peakCCU": 8532,
+  "plays": 6584,
+  "recommendations": 8,
+  "uniquePlayers": 12998
+ },
+ "2026-11-29T09": {
+  "averageMinutesPerPlayer": 36.19,
+  "favorites": 16,
+  "minutesPlayed": 443011,
+  "peakCCU": 7528,
+  "plays": 6444,
+  "recommendations": 5,
+  "uniquePlayers": 12240
+ },
+ "2026-11-29T10": {
+  "averageMinutesPerPlayer": 36.75,
+  "favorites": 12,
+  "minutesPlayed": 431296,
+  "peakCCU": 7288,
+  "plays": 6253,
+  "recommendations": 4,
+  "uniquePlayers": 11737
+ },
+ "2026-11-29T11": {
+  "averageMinutesPerPlayer": 35.87,
+  "favorites": 15,
+  "minutesPlayed": 434605,
+  "peakCCU": 7385,
+  "plays": 6594,
+  "recommendations": 4,
+  "uniquePlayers": 12117
+ },
+ "2026-11-29T12": {
+  "averageMinutesPerPlayer": 36.06,
+  "favorites": 15,
+  "minutesPlayed": 454737,
+  "peakCCU": 7959,
+  "plays": 7004,
+  "recommendations": 2,
+  "uniquePlayers": 12609
+ },
+ "2026-11-29T13": {
+  "averageMinutesPerPlayer": 35.38,
+  "favorites": 7,
+  "minutesPlayed": 503047,
+  "peakCCU": 8793,
+  "plays": 8333,
+  "recommendations": 4,
+  "uniquePlayers": 14218
+ },
+ "2026-11-29T14": {
+  "averageMinutesPerPlayer": 35.18,
+  "favorites": 19,
+  "minutesPlayed": 563701,
+  "peakCCU": 10012,
+  "plays": 9507,
+  "recommendations": 5,
+  "uniquePlayers": 16023
+ },
+ "2026-11-29T15": {
+  "averageMinutesPerPlayer": 35.98,
+  "favorites": 19,
+  "minutesPlayed": 643281,
+  "peakCCU": 11172,
+  "plays": 10728,
+  "recommendations": 2,
+  "uniquePlayers": 17881
  }
 }
