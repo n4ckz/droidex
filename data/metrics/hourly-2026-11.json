@@ -6435,5 +6435,41 @@
   "plays": 8437,
   "recommendations": 6,
   "uniquePlayers": 12994
+ },
+ "2026-11-30T20": {
+  "averageMinutesPerPlayer": 29.94,
+  "favorites": 124,
+  "minutesPlayed": 410565,
+  "peakCCU": 7070,
+  "plays": 8903,
+  "recommendations": 8,
+  "uniquePlayers": 13715
+ },
+ "2026-11-30T21": {
+  "averageMinutesPerPlayer": 29.96,
+  "favorites": 135,
+  "minutesPlayed": 436120,
+  "peakCCU": 7451,
+  "plays": 9485,
+  "recommendations": 6,
+  "uniquePlayers": 14556
+ },
+ "2026-11-30T22": {
+  "averageMinutesPerPlayer": 29.82,
+  "favorites": 114,
+  "minutesPlayed": 438758,
+  "peakCCU": 7630,
+  "plays": 8938,
+  "recommendations": 13,
+  "uniquePlayers": 14716
+ },
+ "2026-11-30T23": {
+  "averageMinutesPerPlayer": 29.64,
+  "favorites": 128,
+  "minutesPlayed": 425710,
+  "peakCCU": 7322,
+  "plays": 9287,
+  "recommendations": 10,
+  "uniquePlayers": 14362
  }
 }
