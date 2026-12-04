@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.21.0 — 2026-12-04
+
+- Closing notice: Droidex will close on January 4, 2027. A banner on the tracker and on every content page (English and French) announces the date and invites players to keep a copy of their registry with ⇩ Export. Online accounts and their saves will be deleted on that date. Everything keeps working normally until then.
+
 ## 1.20.1 — 2026-09-29
 
 - `/fr` and `/fr/` no longer answer 403 (a folder without its own page): they redirect permanently to the tracker in French. The tracker now accepts `?lang=fr` or `?lang=en` in its address, applies it as an explicit language choice (remembered like the language selector) and removes it from the address bar.

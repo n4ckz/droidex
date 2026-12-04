@@ -2,6 +2,8 @@
 
 > Free collection tracker for Star Wars: Droid Tycoon, the Fortnite creative mode by FOAD/Blzn Studios (released May 1st, 2026). Track 200+ droids across 8 variants (Basic, Gold, Diamond, Rainbow, Beskar, Galactic, Stellar, Kyber), plan the 40 Rebirth levels across the 5 cycles, and know exactly which droids to keep physically in your base. Installable as a mobile PWA, works offline, English and French.
 
+Closing notice: Droidex closes on January 4, 2027. The site goes offline on that date and online accounts and their saves are deleted; players can keep a copy of their registry with the Export button until then.
+
 Key facts:
 
 - The game gives no way to check what you already own while standing at the Sandcrawler shop; Droidex fills that gap.

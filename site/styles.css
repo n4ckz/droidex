@@ -40,6 +40,9 @@ header{border-bottom:1px solid rgba(var(--acc-rgb),.25)}
 .flawless-count{color:var(--flaw)}
 .live-ccu{color:var(--ok)}
 .lang-select{font-family:var(--font-hud);font-size:10px;letter-spacing:.1em;color:var(--n-300);border:1px solid var(--accent-800);background:rgba(var(--acc-rgb),.06);padding:3px 6px}
+/* Préavis de fermeture (v1.21.0) : toujours visible, non fermable */
+.closing-banner{padding:10px 14px;text-align:center;font-size:13px;line-height:1.45;color:#f3e2b3;background:rgba(227,179,65,.12);border-bottom:1px solid rgba(227,179,65,.45)}
+.closing-banner strong{color:var(--flaw);font-weight:600}
 .sync-bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between;padding:8px 14px;border-bottom:1px solid rgba(var(--acc-rgb),.15);background:rgba(var(--acc-rgb),.03)}
 .sync-bar[hidden]{display:none}
 .sync-bar .save-state{font-family:var(--font-hud);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--n-400);display:inline-flex;align-items:center;gap:8px}

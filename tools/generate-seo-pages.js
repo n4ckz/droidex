@@ -109,6 +109,7 @@ const STR = {
     ],
     navAria: 'Content pages',
     cta: 'Open the tracker →',
+    closing: '<strong>Droidex is closing on January 4, 2027.</strong> Open the tracker and use <strong>⇩&nbsp;Export</strong> to keep a copy of your registry. Online accounts and their saves will be deleted on that date.',
     legal: 'Fan project not affiliated with Epic Games, Lucasfilm or Disney. Star Wars is a trademark of ' +
       'Lucasfilm Ltd. Droid Tycoon is a Fortnite mode created by FOAD/Blzn Studios. ' +
       '<a href="https://github.com/n4ckz/droidex" rel="noopener">Source code on GitHub</a>.',
@@ -141,6 +142,7 @@ const STR = {
     ],
     navAria: 'Pages de contenu',
     cta: 'Ouvrir le tracker →',
+    closing: '<strong>Droidex ferme le 4 janvier 2027.</strong> Ouvrez le tracker et utilisez <strong>⇩&nbsp;Exporter</strong> pour garder une copie de votre registre. Les comptes en ligne et leurs sauvegardes seront supprimés à cette date.',
     legal: 'Projet de fan non affilié à Epic Games, Lucasfilm ou Disney. Star Wars est une marque de ' +
       'Lucasfilm Ltd. Droid Tycoon est un mode Fortnite créé par FOAD/Blzn Studios. ' +
       '<a href="https://github.com/n4ckz/droidex" rel="noopener">Code source sur GitHub</a>.',
@@ -270,6 +272,7 @@ ${extraHead}</head>
     <a class="tool-btn seo-cta" href="${rel}">${L.cta}</a>
   </div>
 </header>
+<div class="closing-banner" role="note">${L.closing}</div>
 <main class="seo-main">
 <h1>${h1}</h1>
 ${bodyHtml}

@@ -848,6 +848,26 @@ const setTarget = (w, rb) => {
     assert(/location ~ \^\/fr\/\?\$ \{[\s\S]*?return 301 \/\?lang=fr;/.test(conf), 'nginx : /fr et /fr/ → 301 /?lang=fr');
   }
 
+  /* ---- 29. Préavis de fermeture (v1.21.0) ----
+     Bandeau toujours visible annonçant la fermeture du 4 janvier 2027, sur le
+     tracker (EN/FR via I18N) et sur les 8 pages de contenu générées. */
+  console.log('\n[29] Bandeau de préavis de fermeture');
+  {
+    const { window: w, errors } = boot();
+    assert(errors.length === 0, 'préavis : aucune erreur JS');
+    const ban = w.document.getElementById('closingBanner');
+    assert(ban && !ban.hidden && ban.textContent.includes('January 4, 2027') && ban.textContent.includes('Export'),
+      'tracker EN : bandeau visible avec la date et l\'invitation à exporter');
+    w.__test.setLang('fr');
+    assert(ban.textContent.includes('4 janvier 2027') && ban.textContent.includes('Exporter'),
+      'tracker FR : bandeau relibellé en français');
+    const pages = ['value-list', 'rebirth-requirements', 'stats', 'faq'];
+    const readPage = f => fs.readFileSync(path.join(SITE, f), 'utf8');
+    assert(pages.every(p => readPage(p + '/index.html').includes('class="closing-banner"') &&
+      readPage(p + '/index.html').includes('January 4, 2027')), 'pages de contenu EN : bandeau présent');
+    assert(pages.every(p => readPage('fr/' + p + '/index.html').includes('4 janvier 2027')), 'pages de contenu FR : bandeau présent');
+  }
+
   console.log('\n' + (failures ? '❌ ' + failures + ' échec(s)' : '✅ Tous les tests passent'));
   process.exit(failures ? 1 : 0);
 })();

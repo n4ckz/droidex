@@ -1,5 +1,7 @@
 # Droidex — Droidsmith's Registry
 
+> **Droidex is closing on January 4, 2027.** The hosted tracker at droidex.nackz.dev will go offline on that date, and online accounts and their saves will be deleted. Use **⇩ Export** in the tracker to keep a copy of your registry. This repository will then be archived (read-only); the code stays available under its license for self-hosting.
+
 Community collection tracker for **Star Wars: Droid Tycoon**, the Fortnite mode created by FOAD/Blzn Studios (released May 1st, 2026).
 
 The game features a Droidex of 200+ collectible droids across 8 variants (Basic, Gold, Diamond, Rainbow, Beskar, Galactic, Stellar, Kyber) and 40 Rebirth levels across the 5 cycles, each requiring 3 specific droids **physically present in your base**, plus credits. Standing at the Sandcrawler shop, the game gives you no way to know what you already own — this tracker fills that gap.
