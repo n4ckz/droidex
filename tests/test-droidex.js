@@ -55,7 +55,7 @@ function boot(localStorageSeed, lang, navLang, fetchImpl, url) {
   try {
     // les <script> classiques partagent la portée lexicale globale ; on simule en concaténant
     window.eval(bundle +
-      '\n;window.__test = { getState: () => state, applyParsedState, persistState, renderAll, setLang, syncStatesEqual, syncNewerSide, syncStashReplaced };');
+      '\n;window.__test = { getState: () => state, applyParsedState, persistState, renderAll, setLang, syncStatesEqual, syncNewerSide, syncStashReplaced, syncLogin, setPb: p => { pb = p; } };');
   } catch (e) {
     errors.push(e.stack || e.message);
   }
@@ -866,6 +866,30 @@ const setTarget = (w, rb) => {
     assert(pages.every(p => readPage(p + '/index.html').includes('class="closing-banner"') &&
       readPage(p + '/index.html').includes('January 4, 2027')), 'pages de contenu EN : bandeau présent');
     assert(pages.every(p => readPage('fr/' + p + '/index.html').includes('4 janvier 2027')), 'pages de contenu FR : bandeau présent');
+  }
+
+  /* ---- 30. Inscriptions fermées (v1.21.1) ----
+     createRule = null : un compte Google inconnu reçoit 403 → message dédié ;
+     les autres échecs gardent le message générique. */
+  console.log('\n[30] Inscriptions fermées');
+  {
+    const { window: w } = boot();
+    const stubPb = status => ({ authStore: { isValid: false, record: null },
+      collection: () => ({ authWithOAuth2: () => Promise.reject({ status }) }) });
+    const txt = () => w.document.getElementById('syncStatusText').textContent;
+    w.__test.setPb(stubPb(403));
+    await w.__test.syncLogin();
+    assert(txt().includes('New accounts are closed') && w.document.getElementById('syncStatus').classList.contains('err'),
+      'connexion refusée en 403 → « New accounts are closed » en erreur');
+    w.__test.setPb(stubPb(400));
+    await w.__test.syncLogin();
+    assert(txt() === 'Sign-in cancelled or failed', 'autre échec → message générique inchangé');
+    w.__test.setLang('fr');
+    w.__test.setPb(stubPb(403));
+    await w.__test.syncLogin();
+    assert(txt().startsWith('Inscriptions fermées'), 'FR : « Inscriptions fermées »');
+    const mig = fs.readFileSync(path.join(SITE, '..', 'deploy', 'pb_migrations', '1764800000_close_signups.js'), 'utf8');
+    assert(/users\.createRule = null;/.test(mig), 'migration : createRule des users à null');
   }
 
   console.log('\n' + (failures ? '❌ ' + failures + ' échec(s)' : '✅ Tous les tests passent'));

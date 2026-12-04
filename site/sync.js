@@ -175,8 +175,10 @@ async function syncLogin(){
     syncUpdateUI();          /* avant la réconciliation : son message d'issue doit rester visible */
     await syncReconcile();
   }catch(e){
-    syncSetStatus(t('syncLoginFailed'), true);
-    setTimeout(syncUpdateUI, 4000);
+    /* 403 = compte inconnu refusé : inscriptions fermées avant la fermeture
+       du site (migration 1764800000_close_signups) */
+    syncSetStatus(t(e && e.status === 403 ? 'syncSignupsClosed' : 'syncLoginFailed'), true);
+    setTimeout(syncUpdateUI, e && e.status === 403 ? 10000 : 4000);
   }
 }
 function syncLogout(){

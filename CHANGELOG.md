@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.21.1 — 2026-12-04
+
+- New accounts are closed ahead of the January 4, 2027 shutdown: signing in with a Google account that has no Droidex account yet now shows "New accounts are closed" (English and French) instead of creating one. Existing accounts sign in and sync as before. Self-hosters can reopen sign-ups by reverting the `1764800000_close_signups` migration.
+
 ## 1.21.0 — 2026-12-04
 
 - Closing notice: Droidex will close on January 4, 2027. A banner on the tracker and on every content page (English and French) announces the date and invites players to keep a copy of their registry with ⇩ Export. Online accounts and their saves will be deleted on that date. Everything keeps working normally until then.
