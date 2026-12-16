@@ -1684,8 +1684,8 @@
   "peakCCU": 15231,
   "plays": 237490,
   "recommendations": 225,
-  "retentionD1": 0.51,
-  "retentionD7": 0.54,
+  "retentionD1": 0.53,
+  "retentionD7": 0.56,
   "uniquePlayers": 128971
  }
 }
