@@ -1764,5 +1764,16 @@
   "retentionD1": 0.61,
   "retentionD7": 0.64,
   "uniquePlayers": 150728
+ },
+ "2026-12-23": {
+  "averageMinutesPerPlayer": 110.42,
+  "favorites": 922,
+  "minutesPlayed": 17160349,
+  "peakCCU": 20207,
+  "plays": 310673,
+  "recommendations": 269,
+  "retentionD1": 0.7,
+  "retentionD7": 0.66,
+  "uniquePlayers": 155412
  }
 }
